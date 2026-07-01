@@ -1,0 +1,152 @@
+/* Form Validation Styles */
+
+.is-invalid {
+    border-color: #dc2626 !important;
+    background-color: rgba(220, 38, 38, 0.05) !important;
+}
+
+.is-invalid:focus {
+    border-color: #dc2626 !important;
+    box-shadow: 0 0 0 0.2rem rgba(220, 38, 38, 0.25) !important;
+}
+
+.is-valid {
+    border-color: #16a34a !important;
+}
+
+.is-valid:focus {
+    border-color: #16a34a !important;
+    box-shadow: 0 0 0 0.2rem rgba(22, 163, 74, 0.25) !important;
+}
+
+.invalid-feedback {
+    display: none;
+    width: 100%;
+    margin-top: 0.25rem;
+    font-size: 0.875rem;
+    color: #dc2626;
+    font-weight: 500;
+}
+
+.invalid-feedback.d-block {
+    display: block !important;
+}
+
+.alert-validation-form {
+    display: none;
+    margin-bottom: 1.5rem;
+    padding: 0.875rem 1rem;
+    border-radius: 8px;
+    background-color: rgba(220, 38, 38, 0.1);
+    border-left: 4px solid #dc2626;
+    color: #7f1d1d;
+    font-weight: 500;
+}
+
+.alert-validation-form i {
+    margin-right: 0.5rem;
+}
+
+body.dark-mode .is-invalid {
+    border-color: #ef4444 !important;
+    background-color: rgba(239, 68, 68, 0.1) !important;
+}
+
+body.dark-mode .is-invalid:focus {
+    border-color: #ef4444 !important;
+    box-shadow: 0 0 0 0.2rem rgba(239, 68, 68, 0.25) !important;
+}
+
+body.dark-mode .is-valid {
+    border-color: #4ade80 !important;
+}
+
+body.dark-mode .is-valid:focus {
+    border-color: #4ade80 !important;
+    box-shadow: 0 0 0 0.2rem rgba(74, 222, 128, 0.25) !important;
+}
+
+body.dark-mode .invalid-feedback {
+    color: #ef4444;
+}
+
+body.dark-mode .alert-validation-form {
+    background-color: rgba(239, 68, 68, 0.15);
+    border-left-color: #ef4444;
+    color: #fecaca;
+}
+
+/* Form field styling with validation */
+.form-control, .form-select {
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.15);
+    outline: none;
+}
+
+body.dark-mode .form-control, 
+body.dark-mode .form-select {
+    background-color: #1f1f1f;
+    border-color: #404040;
+    color: #e0e0e0;
+}
+
+body.dark-mode .form-control:focus,
+body.dark-mode .form-select:focus {
+    background-color: #262626;
+    border-color: #667eea;
+    color: #e0e0e0;
+}
+
+/* Input validation animations */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+    20%, 40%, 60%, 80% { transform: translateX(5px); }
+}
+
+.form-group.error {
+    animation: shake 0.5s ease-in-out;
+}
+
+/* Success and error message styling */
+.form-status-message {
+    padding: 0.875rem 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-weight: 500;
+}
+
+.form-status-message.success {
+    background-color: rgba(22, 163, 74, 0.1);
+    border-left: 4px solid #16a34a;
+    color: #15803d;
+}
+
+.form-status-message.error {
+    background-color: rgba(220, 38, 38, 0.1);
+    border-left: 4px solid #dc2626;
+    color: #991b1b;
+}
+
+body.dark-mode .form-status-message.success {
+    background-color: rgba(34, 197, 94, 0.15);
+    border-left-color: #4ade80;
+    color: #86efac;
+}
+
+body.dark-mode .form-status-message.error {
+    background-color: rgba(239, 68, 68, 0.15);
+    border-left-color: #ef4444;
+    color: #fecaca;
+}

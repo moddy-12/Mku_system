@@ -1,0 +1,215 @@
+/* Dark Mode Styles */
+:root {
+    --color-bg: #ffffff;
+    --color-text: #1a1a1a;
+    --color-border: #e2e8f0;
+    --color-card: #f8fafc;
+    --color-input: #ffffff;
+    --color-input-border: #cbd5e1;
+}
+
+[data-theme="dark"] {
+    --color-bg: #1a1a2e;
+    --color-text: #e8e8e8;
+    --color-border: #374151;
+    --color-card: #252d42;
+    --color-input: #2a3347;
+    --color-input-border: #3f4655;
+}
+
+/* Apply dark mode globally */
+[data-theme="dark"] body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+[data-theme="dark"] .container,
+[data-theme="dark"] .dashboard-main {
+    background-color: var(--color-bg);
+}
+
+/* Dashboard Cards */
+[data-theme="dark"] .dashboard-card {
+    background-color: var(--color-card);
+    border-color: var(--color-border);
+    color: var(--color-text);
+}
+
+[data-theme="dark"] .stat-card {
+    background: linear-gradient(135deg, #2a3347 0%, #374151 100%);
+    color: #e8e8e8;
+}
+
+/* Forms */
+[data-theme="dark"] .form-control,
+[data-theme="dark"] .form-select,
+[data-theme="dark"] input[type="text"],
+[data-theme="dark"] input[type="email"],
+[data-theme="dark"] input[type="password"],
+[data-theme="dark"] textarea {
+    background-color: var(--color-input);
+    color: var(--color-text);
+    border-color: var(--color-input-border);
+}
+
+[data-theme="dark"] .form-control:focus,
+[data-theme="dark"] .form-select:focus {
+    background-color: var(--color-input);
+    color: var(--color-text);
+    border-color: #667eea;
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+/* Tables */
+[data-theme="dark"] .table-custom {
+    background-color: var(--color-card);
+    color: var(--color-text);
+}
+
+[data-theme="dark"] .table-custom th {
+    background-color: #1a1a2e;
+    color: var(--color-text);
+    border-color: var(--color-border);
+}
+
+[data-theme="dark"] .table-custom td {
+    border-color: var(--color-border);
+}
+
+[data-theme="dark"] .table-custom tbody tr:nth-child(even) {
+    background-color: #1f2937;
+}
+
+[data-theme="dark"] .table-custom tbody tr:hover {
+    background-color: #2a3347;
+}
+
+/* Alerts */
+[data-theme="dark"] .alert {
+    background-color: var(--color-card);
+    border-color: var(--color-border);
+    color: var(--color-text);
+}
+
+[data-theme="dark"] .alert-success {
+    background-color: rgba(34, 197, 94, 0.1);
+    border-color: rgba(34, 197, 94, 0.3);
+    color: #4ade80;
+}
+
+[data-theme="dark"] .alert-danger {
+    background-color: rgba(239, 68, 68, 0.1);
+    border-color: rgba(239, 68, 68, 0.3);
+    color: #f87171;
+}
+
+[data-theme="dark"] .alert-warning {
+    background-color: rgba(250, 204, 21, 0.1);
+    border-color: rgba(250, 204, 21, 0.3);
+    color: #facc15;
+}
+
+/* Headers */
+[data-theme="dark"] .dashboard-card h2,
+[data-theme="dark"] .dashboard-card h3,
+[data-theme="dark"] .dashboard-card h4,
+[data-theme="dark"] .dashboard-card h5,
+[data-theme="dark"] .dashboard-card h6,
+[data-theme="dark"] h2,
+[data-theme="dark"] h3,
+[data-theme="dark"] h4,
+[data-theme="dark"] h5,
+[data-theme="dark"] h6 {
+    color: #e8e8e8;
+}
+
+/* Buttons */
+[data-theme="dark"] .btn-secondary,
+[data-theme="dark"] .btn-light {
+    background-color: var(--color-card);
+    color: var(--color-text);
+    border-color: var(--color-border);
+}
+
+[data-theme="dark"] .btn-secondary:hover,
+[data-theme="dark"] .btn-light:hover {
+    background-color: #2a3347;
+    color: var(--color-text);
+}
+
+/* Navigation */
+[data-theme="dark"] nav,
+[data-theme="dark"] .navbar {
+    background-color: #252d42 !important;
+    color: var(--color-text);
+    border-bottom-color: var(--color-border);
+}
+
+[data-theme="dark"] .navbar-light .navbar-nav .nav-link {
+    color: var(--color-text);
+}
+
+[data-theme="dark"] .navbar-light .navbar-nav .nav-link:hover,
+[data-theme="dark"] .navbar-light .navbar-nav .nav-link.active {
+    color: #667eea;
+}
+
+/* Badge */
+[data-theme="dark"] .badge {
+    background-color: #2a3347;
+    color: #e8e8e8;
+}
+
+/* Course Items */
+[data-theme="dark"] .course-item {
+    border-left-color: #667eea;
+    color: var(--color-text);
+}
+
+[data-theme="dark"] .course-item h6 {
+    color: #667eea;
+}
+
+[data-theme="dark"] .course-item p {
+    color: #b4bcc6;
+}
+
+/* Links */
+[data-theme="dark"] a {
+    color: #667eea;
+}
+
+[data-theme="dark"] a:hover {
+    color: #764ba2;
+}
+
+/* Dark mode toggle button */
+.dark-mode-toggle {
+    cursor: pointer;
+    font-size: 20px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.dark-mode-toggle:hover {
+    background-color: rgba(102, 126, 234, 0.1);
+}
+
+/* Status badges in dark mode */
+[data-theme="dark"] .status-approved,
+[data-theme="dark"] .status-paid {
+    background-color: rgba(34, 197, 94, 0.2) !important;
+    color: #4ade80 !important;
+}
+
+[data-theme="dark"] .status-pending {
+    background-color: rgba(250, 204, 21, 0.2) !important;
+    color: #facc15 !important;
+}
+
+[data-theme="dark"] .status-rejected,
+[data-theme="dark"] .status-unpaid {
+    background-color: rgba(239, 68, 68, 0.2) !important;
+    color: #f87171 !important;
+}
